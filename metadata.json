@@ -1,0 +1,6 @@
+{
+  "name": "Refugee Talent Bridge",
+  "description": "An independent hackathon prototype connecting skilled refugees and displaced professionals with mentors, local experience, fellowships, and professional networks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
